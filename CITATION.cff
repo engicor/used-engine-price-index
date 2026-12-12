@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "ENGICOR Used Engine Price Index"
+message: "If you use this data, please cite it as below."
+type: dataset
+authors:
+  - family-names: Bettiz
+    given-names: Juan Alejandro
+    affiliation: ENGICOR
+url: "https://engicor.com/used-engine-price-index/"
+license: CC-BY-4.0
+keywords: [used engines, auto parts, wholesale prices, price index, Toyota, Nissan, Hyundai, Kia]
